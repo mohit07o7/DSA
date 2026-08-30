@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="go()">Count</button>
+<p id="ans"></p>
+
+<script>
+    function go(){
+        let s=prompt("String").toLowerCase();
+        let a=e=i=o=u=0;
+
+        for(let c of s){
+            if(c=='a')a++;
+            if(c=='e')e++;
+            if(c=='i')i++;
+            if(c=='o')o++;
+            if(c=='u')u++;
+        }
+
+        ans.innerHTML=
+        "Total:"+(a+e+i+o+u)+"<br>"+
+        "A:"+a+" E:"+e+" I:"+i+" O:"+o+" U:"+u;
+    }
+</script>
+
+</body>
+</html>
