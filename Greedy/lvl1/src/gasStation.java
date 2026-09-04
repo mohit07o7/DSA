@@ -5,11 +5,10 @@ public class gasStation {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr = new int[n];
+        int[] arr1 = new int[n];
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        int k = sc.nextInt();
-        int[] arr1 = new int[n];
         for (int i = 0; i < n; i++) {
             arr1[i] = sc.nextInt();
         }
@@ -20,11 +19,9 @@ public class gasStation {
     private static int solve(int[] gas, int[] cost) {
         int totalgas = 0;
         int totalcost = 0;
-        for (int tg : gas) {
-            totalgas += tg;
-        }
-        for (int tc : cost) {
-            totalcost += tc;
+        for (int i = 0; i < gas.length; i++) {
+            totalcost+=cost[i];
+            totalgas+=gas[i];
         }
         if(totalgas<totalcost){
             return -1;
