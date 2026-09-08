@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Scanner;
 
@@ -10,27 +11,17 @@ public class TaskScheduler {
             task[i]=sc.next().charAt(0);
         }
         int k= sc.nextInt();
-        System.out.println(solve(task,k));
+        System.out.println(leastInterval(task,k));
     }
 
-    private static int solve(char[] task, int k) {
-        int [] freq=new int[26];
-        for (char c:task){
-        freq[c-'A']++;
+    public static int leastInterval(char[] tasks, int n) {
+        int[] freq = new int[26];
+        for (char c : tasks) freq[c - 'A']++;
+        Arrays.sort(freq);
+        int maxVal = freq[25] - 1;          // gaps, based on the max
+        int idleSlots = maxVal * n;
+        for (int i = 24; i >= 0 && freq[i] > 0; i--) {  // skip index 25 = the max task
+            idleSlots -= Math.min(freq[i], maxVal);
         }
-        int maxf=0;
-        for (int f:freq){
-            maxf=Math.max(maxf,f);
-        }
-        int gaddhe=maxf-1;
-        int idleslot=gaddhe*k;
-
-        for (int i = 0; i <26 ; i++) {
-            idleslot-=Math.min(gaddhe,freq[i]);
-        }
-        if (idleslot>0){
-            return task.length+idleslot;
-        }
-        return task.length;
-    }
-}
+        return idleSlots > 0 ? idleSlots + tasks.length : tasks.length;
+    }}
