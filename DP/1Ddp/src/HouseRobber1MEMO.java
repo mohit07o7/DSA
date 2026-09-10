@@ -27,8 +27,8 @@ public class HouseRobber1MEMO {
         }
         int pick=memo(arr, index-2, dp)+arr[index];
         int notpick=memo(arr, index-1, dp);
-        int sum=Math.max(pick,notpick);
-        dp[index]=sum;
+        int maxi=Math.max(pick,notpick);
+        dp[index]=maxi;
         return dp[index];
     }
 }
