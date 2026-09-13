@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class SubsetSumProblem {
+public class SubsetSumProblemRecursive {
     static void main() {
         Scanner sc=new Scanner(System.in);
         int n= sc.nextInt();
@@ -8,15 +8,21 @@ public class SubsetSumProblem {
             arr[i]= sc.nextInt();
         }
         int sum= sc.nextInt();
-        System.out.println(solve(arr,sum));
+        System.out.println(solve(arr,n-1,sum));
     }
-     private static boolean solve(int[] arr, int sum) {
-     int n= arr.length;
-     int dp[]=new int[n];
-     dp[0]=arr[0];
-//    if(dp[n-1]==sum){
-//        return true;
-//    }
-         // pick and not pick
+     private static boolean solve(int[] arr,int index, int target) {
+        int n= arr.length;
+        if(target==0){
+            return true;
+        }
+        if(index==0){
+            return arr[0]==target;
+        }
+        boolean pick=false;
+        if(arr[index]<=target){
+            pick=solve(arr, index-1, target-arr[index]);
+        }
+        boolean npick=solve(arr, index-1, target);
+        return pick || npick;
     }
 }

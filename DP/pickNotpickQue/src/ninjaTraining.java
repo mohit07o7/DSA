@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+public class ninjaTraining {
+    static void main() {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int [][]arr=new int[n][3];
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < 3; j++) {
+                arr[i][j]= sc.nextInt();
+            }
+        }
+        System.out.println(solve(arr,n-1,3));
+    }
+
+    private static int solve(int[][] arr, int day, int last) {
+        int n= arr.length;
+        int maxi=0;
+    if(day==0){
+        for (int i = 0; i < 3; i++) {
+            if(i!=last){
+                maxi=Math.max(maxi,arr[0][i]);
+            }
+            return maxi;
+    }
+        for (int i = 0; i < 3; i++) {
+            if(i!=last){
+                int points=arr[day][i]+solve(arr, day-1, i);
+                maxi=Math.max(maxi,points);
+            }
+        }
+        return maxi;
+    }
+}
+//Input: mat[][]= [[1, 2, 5],
+//               [3, 1, 1],
+//               [3, 3, 3]]
+//Output: 11
+
+

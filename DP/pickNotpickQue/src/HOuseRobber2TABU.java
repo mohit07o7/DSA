@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.Scanner;
 
 public class HOuseRobber2TABU {  static void main(String[] args) {
