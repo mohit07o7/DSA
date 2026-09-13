@@ -1,4 +1,3 @@
-import java.util.Arrays;
 import java.util.Scanner;
 
 public class ninjaTraining {
@@ -11,15 +10,9 @@ public class ninjaTraining {
                 arr[i][j] = sc.nextInt();
             }
         }
-        int[][]dp=new int[n][4];
-        for (int j = 0; j <n; j++) {
-        Arrays.fill(dp[j],-1);
-        }
-        System.out.println(solve(arr, n - 1, 3,dp));
+        System.out.println(solve(arr, n - 1, 3));
     }
-
-
-    private static int solve(int[][] arr, int day, int last,int [][]dp) {
+    private static int solve(int[][] arr, int day, int last) {
         int n = arr.length;
         int maxi = 0;
         if (day == 0) {
@@ -28,18 +21,16 @@ public class ninjaTraining {
                     maxi = Math.max(maxi, arr[0][i]);
                 }
             }
-            return dp[day][last]=maxi;
+            return maxi;
         }
-            if(dp[day][last]!=-1){
-                return dp[day][last];
-            }
+
             for (int i = 0; i < 3; i++) {
                 if (i != last) {
-                     dp[day][last] = arr[day][i] + solve(arr, day - 1, i,dp);
-                    maxi = Math.max(maxi, dp[day][last]);
+                     int points = arr[day][i] + solve(arr, day - 1, i);
+                    maxi = Math.max(maxi, points);
                 }
             }
 
-            return dp[day][last]=maxi;
+            return maxi;
     }
 }
