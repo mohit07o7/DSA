@@ -2,7 +2,6 @@ import java.net.Inet4Address;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Scanner;
-
 public class twosum {
     static void main() {
         Scanner sc =new Scanner(System.in);
@@ -14,7 +13,6 @@ public class twosum {
         int k= sc.nextInt();
         System.out.println(Arrays.toString(solve(arr,k)));
     }
-
     private static int[] solve(int[] arr, int k) {
         HashMap<Integer,Integer> map=new HashMap<>();
         for (int i = 0; i < arr.length; i++) {
