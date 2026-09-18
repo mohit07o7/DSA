@@ -14,7 +14,7 @@ public class KadanesAlgo {
     private static int solve(int[] arr) {
         int best=arr[0];
         int ans=arr[0];
-        for (int i = 0; i < arr.length; i++) {
+        for (int i = 1; i < arr.length; i++) {
             int b1=best+arr[i];
             int b2=arr[i];
             best=Math.max(b1,b2);
