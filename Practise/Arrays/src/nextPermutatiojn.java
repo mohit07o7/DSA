@@ -12,10 +12,11 @@ public class nextPermutatiojn {
 
     private static void solve(int[] nums) {
         // find the gola element
-        int golaindex=0;
-        for (int i = nums.length-1; i >=0 ; i--) {
+        int golaindex=-1;
+        for (int i = nums.length-1; i >0 ; i--) {
             if(nums[i-1]<nums[i]){
                 golaindex=i-1;
+                break;
             }
         }
         // find the element which is just greater than the  gola element
@@ -24,6 +25,7 @@ public class nextPermutatiojn {
             for (int i = nums.length - 1; i >= golaindex + 1; i--) {
                 if (nums[i] > nums[golaindex]) {
                     swapEleind = i;
+                    break;
                 }
             }
             //swap the element with the gola element
@@ -47,8 +49,8 @@ public class nextPermutatiojn {
         int j= nums.length-1;
         while(i<j){
             int temp1 = nums[i];
-            nums[i] = nums[i];
-            nums[i] = temp1;
+            nums[i] = nums[j];
+            nums[j] = temp1;
             i++;
             i--;
         }
