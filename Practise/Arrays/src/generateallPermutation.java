@@ -16,7 +16,6 @@ public class generateallPermutation {
         permut(arr,ans,0);
         return ans;
     }
-
     private static void permut(int[] arr, List<List<Integer>> ans, int idx) {
         //base case
         if(idx== arr.length){
@@ -38,7 +37,6 @@ public class generateallPermutation {
             int temp1=arr[i];
             arr[i]=arr[idx];
             arr[i]=temp1;
-
         }
     }
 }
