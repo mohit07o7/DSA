@@ -2,21 +2,37 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/DP/01Knapsack/01Knapsack.iml" filepath="$PROJECT_DIR$/DP/01Knapsack/01Knapsack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/1Ddp/1Ddp.iml" filepath="$PROJECT_DIR$/DP/1Ddp/1Ddp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practise/Arrays/Arrays.iml" filepath="$PROJECT_DIR$/Practise/Arrays/Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practise/bbb/Arraysbbb/Arraysbbb.iml" filepath="$PROJECT_DIR$/Practise/bbb/Arraysbbb/Arraysbbb.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BSonAnswer/BSonAnswer.iml" filepath="$PROJECT_DIR$/BSonAnswer/BSonAnswer.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/Basic/Basic.iml" filepath="$PROJECT_DIR$/SW/Basic/Basic.iml" />
       <module fileurl="file://$PROJECT_DIR$/DP/DP.iml" filepath="$PROJECT_DIR$/DP/DP.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/FWwithDS/FWwithDS.iml" filepath="$PROJECT_DIR$/SW/FWwithDS/FWwithDS.iml" />
       <module fileurl="file://$PROJECT_DIR$/Graphs/Graphs.iml" filepath="$PROJECT_DIR$/Graphs/Graphs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Greedy/Greedy.iml" filepath="$PROJECT_DIR$/Greedy/Greedy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SW/HashMap-Variable-Window/HashMap-Variable-Window.iml" filepath="$PROJECT_DIR$/SW/HashMap-Variable-Window/HashMap-Variable-Window.iml" />
       <module fileurl="file://$PROJECT_DIR$/Heap/Heap.iml" filepath="$PROJECT_DIR$/Heap/Heap.iml" />
       <module fileurl="file://$PROJECT_DIR$/DP/LCS/LCS.iml" filepath="$PROJECT_DIR$/DP/LCS/LCS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Greedy/Lvl2/Lvl2.iml" filepath="$PROJECT_DIR$/Greedy/Lvl2/Lvl2.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/Lvl5/Lvl5.iml" filepath="$PROJECT_DIR$/SW/Lvl5/Lvl5.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/Lvlfour/Lvlfour.iml" filepath="$PROJECT_DIR$/SW/Lvlfour/Lvlfour.iml" />
       <module fileurl="file://$PROJECT_DIR$/DP/MCM/MCM.iml" filepath="$PROJECT_DIR$/DP/MCM/MCM.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practise/Practise.iml" filepath="$PROJECT_DIR$/Practise/Practise.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/SW.iml" filepath="$PROJECT_DIR$/SW/SW.iml" />
       <module fileurl="file://$PROJECT_DIR$/DP/Stocks/Stocks.iml" filepath="$PROJECT_DIR$/DP/Stocks/Stocks.iml" />
       <module fileurl="file://$PROJECT_DIR$/Striver extras.iml" filepath="$PROJECT_DIR$/Striver extras.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tree/Tree.iml" filepath="$PROJECT_DIR$/Tree/Tree.iml" />
       <module fileurl="file://$PROJECT_DIR$/stack/Trees/Trees.iml" filepath="$PROJECT_DIR$/stack/Trees/Trees.iml" />
       <module fileurl="file://$PROJECT_DIR$/SW/HMvariable/VariableSizeWIndow.iml" filepath="$PROJECT_DIR$/SW/HMvariable/VariableSizeWIndow.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practise/bbb/bbb.iml" filepath="$PROJECT_DIR$/Practise/bbb/bbb.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Practise/linkedlist/linkedlist.iml" filepath="$PROJECT_DIR$/Practise/linkedlist/linkedlist.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Greedy/lvl0/lvl0.iml" filepath="$PROJECT_DIR$/Greedy/lvl0/lvl0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Greedy/lvl1/lvl1.iml" filepath="$PROJECT_DIR$/Greedy/lvl1/lvl1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/pickNotpickQue/pickNotpickQue.iml" filepath="$PROJECT_DIR$/DP/pickNotpickQue/pickNotpickQue.iml" />
       <module fileurl="file://$PROJECT_DIR$/recursion/recursion.iml" filepath="$PROJECT_DIR$/recursion/recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/septPOTD/septPOTD.iml" filepath="$PROJECT_DIR$/septPOTD/septPOTD.iml" />
       <module fileurl="file://$PROJECT_DIR$/stack/stack.iml" filepath="$PROJECT_DIR$/stack/stack.iml" />
       <module fileurl="file://$PROJECT_DIR$/stack/Trees/template/template.iml" filepath="$PROJECT_DIR$/stack/Trees/template/template.iml" />
     </modules>

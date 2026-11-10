@@ -23,10 +23,12 @@ public class KSrc {
         if(n==0 || w==0){
             return 0;
         }
+        //this case you have the authority to choose one
         if(wt[n-1]<=w){
             //take or not take
             return Math.max(val[n-1]+knapsack(n-1,w-wt[n-1],wt,val),knapsack(n-1,w,wt,val));
         }
+        //you would not choose any
         else{
             return knapsack(n-1,w,wt,val);
         }

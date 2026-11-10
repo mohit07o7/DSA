@@ -1,0 +1,208 @@
+Week 1 — Conditions, Mathematics and Implementation
+Level 1: Basic conditions and mathematical rules (Days 1–2)
+☐ Fizz Buzz — LeetCode 412: Multiples, divisibility and condition ordering.
+☐ Leap Year — Custom: Combine divisibility rules with exceptions.
+☐ Day of the Year — LeetCode 1154: Month lengths, leap years and valid dates.
+☐ Add Digits — LeetCode 258: Repeated digit operations and mathematical shortcuts.
+☐ Excel Sheet Column Number — LeetCode 171: Convert letters into a base-26 number.
+☐ Roman to Integer — LeetCode 13: When a symbol's value depends on the next symbol.
+Focus: Identify all conditions, check whether they overlap, and decide which condition must be checked first.
+
+
+Level 2: Implementation-heavy rules (Days 3–4)
+☐ Number of Days Between Two Dates — LeetCode 1360: Date conversion, leap years and off-by-one errors.
+☐ Valid Sudoku — LeetCode 36: Validate row, column and box constraints.
+☐ Find the Difference — LeetCode 389: Compare two strings and account for one extra character.
+☐ Check if All Characters Have Equal Number of Occurrences — LeetCode 1941: Frequency counting and equality conditions.
+☐ Determine if Two Events Have Conflict — LeetCode 2446: Interval overlap and boundary equality.
+☐ Check if a Number Is a Sum of Powers of Three — LeetCode 1780: Recognise a number representation rule.
+
+
+Level 3: Number and condition edge cases (Days 5–6)
+☐ Palindrome Number — LeetCode 9
+☐ Reverse Integer — LeetCode 7
+☐ Power of Two — LeetCode 231
+☐ Integer to Roman — LeetCode 12
+☐ String to Integer (atoi) — LeetCode 8
+☐ Happy Number — LeetCode 202
+Check: negative numbers, zero, integer overflow, repeated digits and stopping conditions.
+
+Week 1 target: Given a new multi-condition problem, identify the rules, derive a direct solution, and list edge cases before coding.
+
+
+Week 2 — Arrays: Discovering the Approach
+Level 1: Indexing, duplicates and frequency
+☐ Remove Element — LeetCode 27: Modify an array in place.
+☐ Move Zeroes — LeetCode 283: Preserve relative order while moving elements.
+☐ Majority Element — LeetCode 169: Count occurrences and reason about dominance.
+☐ Find All Numbers Disappeared in an Array — LeetCode 448: Use constraints and array values as clues.
+☐ Missing Number — LeetCode 268: Compare expected and actual values.
+☐ Single Number — LeetCode 136: Exploit a property of duplicates.
+
+
+Level 2: Brute force first, optimisation second
+☐ Maximum Subarray — LeetCode 53
+☐ Product of Array Except Self — LeetCode 238
+☐ Subarray Sum Equals K — LeetCode 560
+☐ Longest Consecutive Sequence — LeetCode 128
+☐ Sort Colors — LeetCode 75
+☐ Find the Duplicate Number — LeetCode 287
+For each problem, derive brute force first. Then ask:
+What work am I repeating?
+What information could I save?
+Does the input have a useful property (sorted order, bounded values or nonnegative numbers)?
+Can I avoid examining every pair or every subarray?
+
+
+
+Level 3: Unfamiliar array reasoning
+☐ First Missing Positive — LeetCode 41
+☐ Container With Most Water — LeetCode 11
+☐ Next Permutation — LeetCode 31
+☐ Find Peak Element — LeetCode 162
+☐ Gas Station — LeetCode 134
+☐ Jump Game — LeetCode 55
+Focus: Understand why the obvious approach fails and what observation enables a better one.
+
+
+
+Week 3 — Strings
+Level 1: Character logic and transformations
+☐ Valid Anagram — LeetCode 242
+☐ First Unique Character in a String — LeetCode 387
+☐ Reverse Words in a String III — LeetCode 557
+☐ Length of Last Word — LeetCode 58
+☐ Custom Sort String — LeetCode 791
+☐ Isomorphic Strings — LeetCode 205
+
+
+Level 2: String questions that require an observation
+☐ Longest Substring Without Repeating Characters — LeetCode 3
+☐ Group Anagrams — LeetCode 49
+☐ Longest Palindromic Substring — LeetCode 5
+☐ String Compression — LeetCode 443
+☐ Find All Anagrams in a String — LeetCode 438
+☐ Minimum Remove to Make Valid Parentheses — LeetCode 1249
+
+
+Level 3: Parsing and tricky conditions
+☐ Multiply Strings — LeetCode 43
+☐ Compare Version Numbers — LeetCode 165
+☐ Simplify Path — LeetCode 71
+☐ Decode String — LeetCode 394
+☐ Basic Calculator II — LeetCode 227
+Focus: Practise character manipulation, frequency counting, parsing and converting messy input into precise rules.
+
+
+Week 4 — Maths, Digits and Number Properties
+Level 1: Number fundamentals
+☐ Count Primes — LeetCode 204
+☐ GCD and LCM
+☐ Factorial Trailing Zeroes — LeetCode 172
+☐ Sqrt(x) — LeetCode 69
+☐ Pow(x, n) — LeetCode 50
+☐ Ugly Number — LeetCode 263
+
+
+Level 2: Mathematical observations
+☐ Bulb Switcher — LeetCode 319
+☐ Water and Jug Problem — LeetCode 365
+☐ Integer Break — LeetCode 343
+☐ Consecutive Numbers Sum — LeetCode 829
+☐ Sum of Square Numbers — LeetCode 633
+☐ Maximum Points on a Line — LeetCode 149
+
+
+Level 3: Custom maths challenges
+☐ Challenge 1 — Digit transformation: Given an integer, repeatedly replace it with the sum of the squares of its digits. Return whether it eventually reaches 1 or enters a cycle. Consider digit extraction, termination and repeated states.
+☐ Challenge 2 — Minimum operations: Starting from n, you can subtract 1 or divide by 2 when divisible by 2. Find the minimum operations needed to reach 1. Consider greedy choices versus dynamic programming.
+☐ Challenge 3 — Count valid pairs: Given an array of integers, count pairs i < j for which the sum is divisible by k. Consider remainders, complements and counting.
+☐ Challenge 4 — Largest number from digits: Rearrange the digits of a nonnegative integer to form the largest possible number. Decide what to do with zeros and leading zeros. Consider sorting, digits and integer overflow.
+
+
+
+Week 5 — Edge Cases, Greedy Thinking and Critical Reasoning
+Problems
+☐ 3Sum — LeetCode 15
+☐ 3Sum Closest — LeetCode 16
+☐ Merge Intervals — LeetCode 56
+☐ Non-overlapping Intervals — LeetCode 435
+☐ Daily Temperatures — LeetCode 739
+☐ Asteroid Collision — LeetCode 735
+☐ Partition Labels — LeetCode 763
+☐ Boats to Save People — LeetCode 881
+☐ Find the Winner of the Circular Game — LeetCode 1823
+☐ Hand of Straights — LeetCode 846
+
+
+
+Questions to test your approach
+Can the order of processing change the answer?
+Does sorting lose useful information?
+Does a locally best decision always produce a globally optimal answer?
+What is the smallest input that breaks my approach?
+Can I prove the optimisation is correct, rather than just observing that it passes examples?
+Edge-case checklist
+Empty or smallest input: [], [5]
+Duplicates: [2,2,2,2]
+Negative numbers: [-5,-1,0,4]
+Already sorted: [1,2,3,4]
+Reverse sorted: [4,3,2,1]
+All values equal: [7,7,7]
+Integer boundaries: Near Integer.MAX_VALUE
+No valid answer: No pair or subarray satisfies the condition
+Multiple valid answers: Decide whether to return one or all
+Boundary equality: Exactly equal endpoints or target values
+Use only the edge cases that apply to the problem.
+
+
+
+
+Week 6 — Mixed Unseen-Question Challenge
+Solve in random order. Do not look at problem tags or hints during the first 25–30 minutes.
+☐ LeetCode 14 — Longest Common Prefix (Easy)
+☐ LeetCode 169 — Majority Element (Easy)
+☐ LeetCode 189 — Rotate Array (Medium)
+☐ LeetCode 274 — H-Index (Medium)
+☐ LeetCode 334 — Increasing Triplet Subsequence (Medium)
+☐ LeetCode 442 — Find All Duplicates in an Array (Medium)
+☐ LeetCode 525 — Contiguous Array (Medium)
+☐ LeetCode 665 — Non-decreasing Array (Medium)
+☐ LeetCode 845 — Longest Mountain in Array (Medium)
+☐ LeetCode 896 — Monotonic Array (Easy)
+☐ LeetCode 948 — Bag of Tokens (Medium)
+☐ LeetCode 1051 — Height Checker (Easy)
+
+
+Rules
+Write down your initial idea, even if it is brute force.
+If stuck, create a small example and trace it manually.
+After studying the solution, close it and reproduce the algorithm from memory.
+Method for Every Problem
+Understand the requirement: Write the input, output, constraints and one example in your own words.
+Find brute force: Start with the simplest correct approach; consider checking every pair, element or possible choice.
+Find the bottleneck: Look for repeated work. Consider sorting, a frequency map, prefix sums, two pointers or another technique.
+Test the idea: Dry-run a normal case and an edge case before coding.
+Record the takeaway: Write one sentence about the key observation, plus time and space complexity.
+Daily Schedule
+Time
+Activity
+15 min
+Re-solve one question from yesterday without notes.
+40 min
+Attempt one new problem independently.
+30 min
+Attempt a second problem or investigate edge cases in the first.
+15 min
+Review the solution, complexity and key observation.
+10 min
+Revisit an older problem from 3–7 days ago.
+
+Progress Tracker
+Mark each problem as complete only after you can explain the approach without looking at the solution.
+☐ Week 1 complete: I can identify conditions, implement a direct solution and list edge cases.
+☐ Week 2 complete: I can derive brute force and identify repeated work in array problems.
+☐ Week 3 complete: I can handle character logic, frequency counting and parsing.
+☐ Week 4 complete: I can reason about digits and mathematical properties.
+☐ Week 5 complete: I can challenge assumptions and test edge cases.
+☐ Week 6 complete: I can attempt unseen problems without tags or early hints.
