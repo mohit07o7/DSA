@@ -43,19 +43,25 @@ public class mergesort {
             }
             k++;
             }
-            //while comparing if the right part gets fininshed and we are only left with the left part then we can just put whatever is left on the left part
+            //while comparing if the right part gets fininshed
+            // and we are only left with the left part then
+            // we can just put whatever is left on the left part
             while(i<=mid){
              temp[k]=arr[i];
              k++;
              i++;
             }
-            //while comparing if the right part gets fininshed and we are only left with the right part then we can just put whatever is left on the right part
+            //while comparing if the right part gets fininshed
+            // and we are only left with the right part then
+            // we can just put whatever is left on the right part
             while(j<=high){
                 temp[k]=arr[j];
                 j++;
                 k++;
             }
-            //now our temp array is completed and we need the exact same array into our given array so we just need to copy it and put it back into our original array
+            //now our temp array is completed and we need
+            // the exact same array into our given array
+            // so we just need to copy it and put it back into our original array
         for (int l = low; l <=high ; l++) {
             arr[l]=temp[l];
         }
