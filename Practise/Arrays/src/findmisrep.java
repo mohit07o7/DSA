@@ -20,13 +20,15 @@ public class findmisrep {
                 if (arr[j] == i) {
                     count++;
                 }
+            }
                 if (count == 2) {
                     repeat = i;
                     break;
                 }
-            }
+
                 if(count==0){
                     miss=i;
+                    break;
                 }
 
         }
